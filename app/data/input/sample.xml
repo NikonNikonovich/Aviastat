@@ -1,0 +1,745 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<data>
+  <flight_specialists>
+    <specialist>
+      <id>1</id>
+      <full_name>Иван Иванов</full_name>
+      <position>Пилот</position>
+    </specialist>
+    <specialist>
+      <id>2</id>
+      <full_name>Петр Петров</full_name>
+      <position>Пилот</position>
+    </specialist>
+    <specialist>
+      <id>3</id>
+      <full_name>Сергей Смирнов</full_name>
+      <position>Пилот</position>
+    </specialist>
+    <specialist>
+      <id>4</id>
+      <full_name>Алексей Козлов</full_name>
+      <position>Бортпроводник</position>
+    </specialist>
+    <specialist>
+      <id>5</id>
+      <full_name>Мария Соколова</full_name>
+      <position>Бортпроводник</position>
+    </specialist>
+    <specialist>
+      <id>6</id>
+      <full_name>Дмитрий Морозов</full_name>
+      <position>Пилот</position>
+    </specialist>
+    <specialist>
+      <id>7</id>
+      <full_name>Елена Волкова</full_name>
+      <position>Бортпроводник</position>
+    </specialist>
+    <specialist>
+      <id>8</id>
+      <full_name>Анна Новикова</full_name>
+      <position>Бортпроводник</position>
+    </specialist>
+    <specialist>
+      <id>9</id>
+      <full_name>Михаил Егоров</full_name>
+      <position>Пилот</position>
+    </specialist>
+    <specialist>
+      <id>10</id>
+      <full_name>Татьяна Павлова</full_name>
+      <position>Бортпроводник</position>
+    </specialist>
+  </flight_specialists>
+
+  <flights>
+    <flight>
+      <flight_id>FL001-20260601</flight_id>
+      <aircraft>
+        <type>Airbus A320</type>
+        <number>AB-542125</number>
+      </aircraft>
+      <departure>
+        <airport>Курумоч</airport>
+        <time>2026-06-01T08:00:00</time>
+      </departure>
+      <arrival>
+        <airport>Шереметьево</airport>
+        <time>2026-06-01T18:00:00</time>
+      </arrival>
+      <crew>
+        <member>
+          <specialist_id>1</specialist_id>
+          <role>Первый пилот</role>
+        </member>
+        <member>
+          <specialist_id>2</specialist_id>
+          <role>Второй пилот</role>
+        </member>
+        <member>
+          <specialist_id>3</specialist_id>
+          <role>Второй пилот</role>
+        </member>
+        <member>
+          <specialist_id>4</specialist_id>
+          <role>Бортпроводник</role>
+        </member>
+        <member>
+          <specialist_id>6</specialist_id>
+          <role>Бортпроводник</role>
+        </member>
+      </crew>
+    </flight>
+
+    <flight>
+      <flight_id>FL002-20260602</flight_id>
+      <aircraft>
+        <type>Boeing 737</type>
+        <number>BO-789123</number>
+      </aircraft>
+      <departure>
+        <airport>Шереметьево</airport>
+        <time>2026-06-02T09:00:00</time>
+      </departure>
+      <arrival>
+        <airport>Пулково</airport>
+        <time>2026-06-02T17:00:00</time>
+      </arrival>
+      <crew>
+        <member>
+          <specialist_id>1</specialist_id>
+          <role>Первый пилот</role>
+        </member>
+        <member>
+          <specialist_id>2</specialist_id>
+          <role>Второй пилот</role>
+        </member>
+        <member>
+          <specialist_id>5</specialist_id>
+          <role>Бортпроводник</role>
+        </member>
+        <member>
+          <specialist_id>7</specialist_id>
+          <role>Бортпроводник</role>
+        </member>
+      </crew>
+    </flight>
+
+    <flight>
+      <flight_id>FL003-20260603</flight_id>
+      <aircraft>
+        <type>Airbus A321</type>
+        <number>AB-345678</number>
+      </aircraft>
+      <departure>
+        <airport>Пулково</airport>
+        <time>2026-06-03T08:00:00</time>
+      </departure>
+      <arrival>
+        <airport>Курумоч</airport>
+        <time>2026-06-03T16:00:00</time>
+      </arrival>
+      <crew>
+        <member>
+          <specialist_id>3</specialist_id>
+          <role>Первый пилот</role>
+        </member>
+        <member>
+          <specialist_id>1</specialist_id>
+          <role>Второй пилот</role>
+        </member>
+        <member>
+          <specialist_id>4</specialist_id>
+          <role>Бортпроводник</role>
+        </member>
+        <member>
+          <specialist_id>8</specialist_id>
+          <role>Бортпроводник</role>
+        </member>
+      </crew>
+    </flight>
+
+    <flight>
+      <flight_id>FL004-20260604</flight_id>
+      <aircraft>
+        <type>Airbus A330</type>
+        <number>AB-987654</number>
+      </aircraft>
+      <departure>
+        <airport>Курумоч</airport>
+        <time>2026-06-04T07:00:00</time>
+      </departure>
+      <arrival>
+        <airport>Шереметьево</airport>
+        <time>2026-06-04T17:00:00</time>
+      </arrival>
+      <crew>
+        <member>
+          <specialist_id>6</specialist_id>
+          <role>Первый пилот</role>
+        </member>
+        <member>
+          <specialist_id>9</specialist_id>
+          <role>Второй пилот</role>
+        </member>
+        <member>
+          <specialist_id>4</specialist_id>
+          <role>Бортпроводник</role>
+        </member>
+        <member>
+          <specialist_id>10</specialist_id>
+          <role>Бортпроводник</role>
+        </member>
+      </crew>
+    </flight>
+
+    <flight>
+      <flight_id>FL005-20260605</flight_id>
+      <aircraft>
+        <type>Boeing 777</type>
+        <number>BO-456789</number>
+      </aircraft>
+      <departure>
+        <airport>Шереметьево</airport>
+        <time>2026-06-05T10:00:00</time>
+      </departure>
+      <arrival>
+        <airport>Пулково</airport>
+        <time>2026-06-05T18:00:00</time>
+      </arrival>
+      <crew>
+        <member>
+          <specialist_id>2</specialist_id>
+          <role>Первый пилот</role>
+        </member>
+        <member>
+          <specialist_id>3</specialist_id>
+          <role>Второй пилот</role>
+        </member>
+        <member>
+          <specialist_id>5</specialist_id>
+          <role>Бортпроводник</role>
+        </member>
+        <member>
+          <specialist_id>7</specialist_id>
+          <role>Бортпроводник</role>
+        </member>
+      </crew>
+    </flight>
+
+    <flight>
+      <flight_id>FL006-20260606</flight_id>
+      <aircraft>
+        <type>Airbus A320</type>
+        <number>AB-111222</number>
+      </aircraft>
+      <departure>
+        <airport>Пулково</airport>
+        <time>2026-06-06T08:00:00</time>
+      </departure>
+      <arrival>
+        <airport>Курумоч</airport>
+        <time>2026-06-06T18:00:00</time>
+      </arrival>
+      <crew>
+        <member>
+          <specialist_id>1</specialist_id>
+          <role>Первый пилот</role>
+        </member>
+        <member>
+          <specialist_id>6</specialist_id>
+          <role>Второй пилот</role>
+        </member>
+        <member>
+          <specialist_id>8</specialist_id>
+          <role>Бортпроводник</role>
+        </member>
+        <member>
+          <specialist_id>10</specialist_id>
+          <role>Бортпроводник</role>
+        </member>
+      </crew>
+    </flight>
+
+    <flight>
+      <flight_id>FL007-20260607</flight_id>
+      <aircraft>
+        <type>Boeing 737</type>
+        <number>BO-333444</number>
+      </aircraft>
+      <departure>
+        <airport>Курумоч</airport>
+        <time>2026-06-07T09:00:00</time>
+      </departure>
+      <arrival>
+        <airport>Шереметьево</airport>
+        <time>2026-06-07T19:00:00</time>
+      </arrival>
+      <crew>
+        <member>
+          <specialist_id>2</specialist_id>
+          <role>Первый пилот</role>
+        </member>
+        <member>
+          <specialist_id>9</specialist_id>
+          <role>Второй пилот</role>
+        </member>
+        <member>
+          <specialist_id>4</specialist_id>
+          <role>Бортпроводник</role>
+        </member>
+        <member>
+          <specialist_id>5</specialist_id>
+          <role>Бортпроводник</role>
+        </member>
+      </crew>
+    </flight>
+
+    <flight>
+      <flight_id>FL008-20260608</flight_id>
+      <aircraft>
+        <type>Airbus A321</type>
+        <number>AB-555666</number>
+      </aircraft>
+      <departure>
+        <airport>Шереметьево</airport>
+        <time>2026-06-08T08:00:00</time>
+      </departure>
+      <arrival>
+        <airport>Пулково</airport>
+        <time>2026-06-08T18:00:00</time>
+      </arrival>
+      <crew>
+        <member>
+          <specialist_id>3</specialist_id>
+          <role>Первый пилот</role>
+        </member>
+        <member>
+          <specialist_id>6</specialist_id>
+          <role>Второй пилот</role>
+        </member>
+        <member>
+          <specialist_id>7</specialist_id>
+          <role>Бортпроводник</role>
+        </member>
+        <member>
+          <specialist_id>10</specialist_id>
+          <role>Бортпроводник</role>
+        </member>
+      </crew>
+    </flight>
+
+    <flight>
+      <flight_id>FL009-20260609</flight_id>
+      <aircraft>
+        <type>Airbus A330</type>
+        <number>AB-777888</number>
+      </aircraft>
+      <departure>
+        <airport>Пулково</airport>
+        <time>2026-06-09T06:00:00</time>
+      </departure>
+      <arrival>
+        <airport>Курумоч</airport>
+        <time>2026-06-09T16:00:00</time>
+      </arrival>
+      <crew>
+        <member>
+          <specialist_id>1</specialist_id>
+          <role>Первый пилот</role>
+        </member>
+        <member>
+          <specialist_id>2</specialist_id>
+          <role>Второй пилот</role>
+        </member>
+        <member>
+          <specialist_id>8</specialist_id>
+          <role>Бортпроводник</role>
+        </member>
+        <member>
+          <specialist_id>9</specialist_id>
+          <role>Бортпроводник</role>
+        </member>
+      </crew>
+    </flight>
+
+    <flight>
+      <flight_id>FL010-20260610</flight_id>
+      <aircraft>
+        <type>Boeing 777</type>
+        <number>BO-999000</number>
+      </aircraft>
+      <departure>
+        <airport>Курумоч</airport>
+        <time>2026-06-10T10:00:00</time>
+      </departure>
+      <arrival>
+        <airport>Шереметьево</airport>
+        <time>2026-06-10T20:00:00</time>
+      </arrival>
+      <crew>
+        <member>
+          <specialist_id>6</specialist_id>
+          <role>Первый пилот</role>
+        </member>
+        <member>
+          <specialist_id>3</specialist_id>
+          <role>Второй пилот</role>
+        </member>
+        <member>
+          <specialist_id>4</specialist_id>
+          <role>Бортпроводник</role>
+        </member>
+        <member>
+          <specialist_id>5</specialist_id>
+          <role>Бортпроводник</role>
+        </member>
+      </crew>
+    </flight>
+
+    <flight>
+      <flight_id>FL011-20260611</flight_id>
+      <aircraft>
+        <type>Airbus A320</type>
+        <number>AB-123456</number>
+      </aircraft>
+      <departure>
+        <airport>Шереметьево</airport>
+        <time>2026-06-11T08:00:00</time>
+      </departure>
+      <arrival>
+        <airport>Пулково</airport>
+        <time>2026-06-11T16:00:00</time>
+      </arrival>
+      <crew>
+        <member>
+          <specialist_id>2</specialist_id>
+          <role>Первый пилот</role>
+        </member>
+        <member>
+          <specialist_id>1</specialist_id>
+          <role>Второй пилот</role>
+        </member>
+        <member>
+          <specialist_id>7</specialist_id>
+          <role>Бортпроводник</role>
+        </member>
+        <member>
+          <specialist_id>10</specialist_id>
+          <role>Бортпроводник</role>
+        </member>
+      </crew>
+    </flight>
+
+    <flight>
+      <flight_id>FL012-20260612</flight_id>
+      <aircraft>
+        <type>Boeing 737</type>
+        <number>BO-654321</number>
+      </aircraft>
+      <departure>
+        <airport>Пулково</airport>
+        <time>2026-06-12T09:00:00</time>
+      </departure>
+      <arrival>
+        <airport>Курумоч</airport>
+        <time>2026-06-12T19:00:00</time>
+      </arrival>
+      <crew>
+        <member>
+          <specialist_id>3</specialist_id>
+          <role>Первый пилот</role>
+        </member>
+        <member>
+          <specialist_id>9</specialist_id>
+          <role>Второй пилот</role>
+        </member>
+        <member>
+          <specialist_id>4</specialist_id>
+          <role>Бортпроводник</role>
+        </member>
+        <member>
+          <specialist_id>8</specialist_id>
+          <role>Бортпроводник</role>
+        </member>
+      </crew>
+    </flight>
+
+    <flight>
+      <flight_id>FL013-20260613</flight_id>
+      <aircraft>
+        <type>Airbus A321</type>
+        <number>AB-789012</number>
+      </aircraft>
+      <departure>
+        <airport>Курумоч</airport>
+        <time>2026-06-13T08:00:00</time>
+      </departure>
+      <arrival>
+        <airport>Шереметьево</airport>
+        <time>2026-06-13T18:00:00</time>
+      </arrival>
+      <crew>
+        <member>
+          <specialist_id>6</specialist_id>
+          <role>Первый пилот</role>
+        </member>
+        <member>
+          <specialist_id>2</specialist_id>
+          <role>Второй пилот</role>
+        </member>
+        <member>
+          <specialist_id>5</specialist_id>
+          <role>Бортпроводник</role>
+        </member>
+        <member>
+          <specialist_id>7</specialist_id>
+          <role>Бортпроводник</role>
+        </member>
+      </crew>
+    </flight>
+
+    <flight>
+      <flight_id>FL014-20260614</flight_id>
+      <aircraft>
+        <type>Airbus A330</type>
+        <number>AB-234567</number>
+      </aircraft>
+      <departure>
+        <airport>Шереметьево</airport>
+        <time>2026-06-14T06:00:00</time>
+      </departure>
+      <arrival>
+        <airport>Пулково</airport>
+        <time>2026-06-14T16:00:00</time>
+      </arrival>
+      <crew>
+        <member>
+          <specialist_id>1</specialist_id>
+          <role>Первый пилот</role>
+        </member>
+        <member>
+          <specialist_id>3</specialist_id>
+          <role>Второй пилот</role>
+        </member>
+        <member>
+          <specialist_id>8</specialist_id>
+          <role>Бортпроводник</role>
+        </member>
+        <member>
+          <specialist_id>10</specialist_id>
+          <role>Бортпроводник</role>
+        </member>
+      </crew>
+    </flight>
+
+    <flight>
+      <flight_id>FL015-20260615</flight_id>
+      <aircraft>
+        <type>Boeing 777</type>
+        <number>BO-345678</number>
+      </aircraft>
+      <departure>
+        <airport>Пулково</airport>
+        <time>2026-06-15T10:00:00</time>
+      </departure>
+      <arrival>
+        <airport>Курумоч</airport>
+        <time>2026-06-15T20:00:00</time>
+      </arrival>
+      <crew>
+        <member>
+          <specialist_id>2</specialist_id>
+          <role>Первый пилот</role>
+        </member>
+        <member>
+          <specialist_id>6</specialist_id>
+          <role>Второй пилот</role>
+        </member>
+        <member>
+          <specialist_id>4</specialist_id>
+          <role>Бортпроводник</role>
+        </member>
+        <member>
+          <specialist_id>9</specialist_id>
+          <role>Бортпроводник</role>
+        </member>
+      </crew>
+    </flight>
+
+    <flight>
+      <flight_id>FL016-20260616</flight_id>
+      <aircraft>
+        <type>Airbus A320</type>
+        <number>AB-456789</number>
+      </aircraft>
+      <departure>
+        <airport>Курумоч</airport>
+        <time>2026-06-16T08:00:00</time>
+      </departure>
+      <arrival>
+        <airport>Шереметьево</airport>
+        <time>2026-06-16T18:00:00</time>
+      </arrival>
+      <crew>
+        <member>
+          <specialist_id>1</specialist_id>
+          <role>Первый пилот</role>
+        </member>
+        <member>
+          <specialist_id>9</specialist_id>
+          <role>Второй пилот</role>
+        </member>
+        <member>
+          <specialist_id>5</specialist_id>
+          <role>Бортпроводник</role>
+        </member>
+        <member>
+          <specialist_id>7</specialist_id>
+          <role>Бортпроводник</role>
+        </member>
+      </crew>
+    </flight>
+
+    <flight>
+      <flight_id>FL017-20260617</flight_id>
+      <aircraft>
+        <type>Boeing 737</type>
+        <number>BO-567890</number>
+      </aircraft>
+      <departure>
+        <airport>Шереметьево</airport>
+        <time>2026-06-17T09:00:00</time>
+      </departure>
+      <arrival>
+        <airport>Пулково</airport>
+        <time>2026-06-17T17:00:00</time>
+      </arrival>
+      <crew>
+        <member>
+          <specialist_id>3</specialist_id>
+          <role>Первый пилот</role>
+        </member>
+        <member>
+          <specialist_id>6</specialist_id>
+          <role>Второй пилот</role>
+        </member>
+        <member>
+          <specialist_id>4</specialist_id>
+          <role>Бортпроводник</role>
+        </member>
+        <member>
+          <specialist_id>8</specialist_id>
+          <role>Бортпроводник</role>
+        </member>
+      </crew>
+    </flight>
+
+    <flight>
+      <flight_id>FL018-20260618</flight_id>
+      <aircraft>
+        <type>Airbus A321</type>
+        <number>AB-678901</number>
+      </aircraft>
+      <departure>
+        <airport>Пулково</airport>
+        <time>2026-06-18T08:00:00</time>
+      </departure>
+      <arrival>
+        <airport>Курумоч</airport>
+        <time>2026-06-18T16:00:00</time>
+      </arrival>
+      <crew>
+        <member>
+          <specialist_id>2</specialist_id>
+          <role>Первый пилот</role>
+        </member>
+        <member>
+          <specialist_id>1</specialist_id>
+          <role>Второй пилот</role>
+        </member>
+        <member>
+          <specialist_id>7</specialist_id>
+          <role>Бортпроводник</role>
+        </member>
+        <member>
+          <specialist_id>10</specialist_id>
+          <role>Бортпроводник</role>
+        </member>
+      </crew>
+    </flight>
+
+    <flight>
+      <flight_id>FL019-20260619</flight_id>
+      <aircraft>
+        <type>Airbus A330</type>
+        <number>AB-789012</number>
+      </aircraft>
+      <departure>
+        <airport>Курумоч</airport>
+        <time>2026-06-19T07:00:00</time>
+      </departure>
+      <arrival>
+        <airport>Шереметьево</airport>
+        <time>2026-06-19T17:00:00</time>
+      </arrival>
+      <crew>
+        <member>
+          <specialist_id>6</specialist_id>
+          <role>Первый пилот</role>
+        </member>
+        <member>
+          <specialist_id>9</specialist_id>
+          <role>Второй пилот</role>
+        </member>
+        <member>
+          <specialist_id>4</specialist_id>
+          <role>Бортпроводник</role>
+        </member>
+        <member>
+          <specialist_id>5</specialist_id>
+          <role>Бортпроводник</role>
+        </member>
+      </crew>
+    </flight>
+
+    <flight>
+      <flight_id>FL020-20260620</flight_id>
+      <aircraft>
+        <type>Boeing 777</type>
+        <number>BO-890123</number>
+      </aircraft>
+      <departure>
+        <airport>Шереметьево</airport>
+        <time>2026-06-20T10:00:00</time>
+      </departure>
+      <arrival>
+        <airport>Пулково</airport>
+        <time>2026-06-20T20:00:00</time>
+      </arrival>
+      <crew>
+        <member>
+          <specialist_id>1</specialist_id>
+          <role>Первый пилот</role>
+        </member>
+        <member>
+          <specialist_id>2</specialist_id>
+          <role>Второй пилот</role>
+        </member>
+        <member>
+          <specialist_id>3</specialist_id>
+          <role>Второй пилот</role>
+        </member>
+        <member>
+          <specialist_id>8</specialist_id>
+          <role>Бортпроводник</role>
+        </member>
+        <member>
+          <specialist_id>10</specialist_id>
+          <role>Бортпроводник</role>
+        </member>
+      </crew>
+    </flight>
+  </flights>
+</data>

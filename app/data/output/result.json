@@ -1,0 +1,151 @@
+{
+  "flight_specialists": [
+    {
+      "id": 1,
+      "full_name": "Иван Иванов",
+      "position": "Пилот",
+      "time_data": [
+        {
+          "year_month": "2026-06",
+          "total_work_time": "92:00:00",
+          "marks": [
+            "Monthly overtime",
+            "Daily overtime"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "full_name": "Петр Петров",
+      "position": "Пилот",
+      "time_data": [
+        {
+          "year_month": "2026-06",
+          "total_work_time": "92:00:00",
+          "marks": [
+            "Monthly overtime",
+            "Daily overtime"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "full_name": "Сергей Смирнов",
+      "position": "Пилот",
+      "time_data": [
+        {
+          "year_month": "2026-06",
+          "total_work_time": "84:00:00",
+          "marks": [
+            "Monthly overtime",
+            "Weekly overtime",
+            "Daily overtime"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "full_name": "Алексей Козлов",
+      "position": "Бортпроводник",
+      "time_data": [
+        {
+          "year_month": "2026-06",
+          "total_work_time": "86:00:00",
+          "marks": [
+            "Monthly overtime",
+            "Weekly overtime",
+            "Daily overtime"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "full_name": "Мария Соколова",
+      "position": "Бортпроводник",
+      "time_data": [
+        {
+          "year_month": "2026-06",
+          "total_work_time": "66:00:00",
+          "marks": [
+            "Daily overtime"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "full_name": "Дмитрий Морозов",
+      "position": "Пилот",
+      "time_data": [
+        {
+          "year_month": "2026-06",
+          "total_work_time": "88:00:00",
+          "marks": [
+            "Monthly overtime",
+            "Daily overtime"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "full_name": "Елена Волкова",
+      "position": "Бортпроводник",
+      "time_data": [
+        {
+          "year_month": "2026-06",
+          "total_work_time": "62:00:00",
+          "marks": [
+            "Daily overtime"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "full_name": "Анна Новикова",
+      "position": "Бортпроводник",
+      "time_data": [
+        {
+          "year_month": "2026-06",
+          "total_work_time": "66:00:00",
+          "marks": [
+            "Daily overtime"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "full_name": "Михаил Егоров",
+      "position": "Пилот",
+      "time_data": [
+        {
+          "year_month": "2026-06",
+          "total_work_time": "70:00:00",
+          "marks": [
+            "Daily overtime"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "full_name": "Татьяна Павлова",
+      "position": "Бортпроводник",
+      "time_data": [
+        {
+          "year_month": "2026-06",
+          "total_work_time": "66:00:00",
+          "marks": [
+            "Daily overtime"
+          ]
+        }
+      ]
+    }
+    ]
+}

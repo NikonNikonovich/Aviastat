@@ -1,0 +1,478 @@
+{
+  "flight_specialists": [
+    {
+      "id": 1,
+      "full_name": "Иван Иванов",
+      "position": "Пилот"
+    },
+    {
+      "id": 2,
+      "full_name": "Петр Петров",
+      "position": "Пилот"
+    },
+    {
+      "id": 3,
+      "full_name": "Сергей Смирнов",
+      "position": "Пилот"
+    },
+    {
+      "id": 4,
+      "full_name": "Алексей Козлов",
+      "position": "Бортпроводник"
+    },
+    {
+      "id": 5,
+      "full_name": "Мария Соколова",
+      "position": "Бортпроводник"
+    },
+    {
+      "id": 6,
+      "full_name": "Дмитрий Морозов",
+      "position": "Пилот"
+    },
+    {
+      "id": 7,
+      "full_name": "Елена Волкова",
+      "position": "Бортпроводник"
+    },
+    {
+      "id": 8,
+      "full_name": "Анна Новикова",
+      "position": "Бортпроводник"
+    },
+    {
+      "id": 9,
+      "full_name": "Михаил Егоров",
+      "position": "Пилот"
+    },
+    {
+      "id": 10,
+      "full_name": "Татьяна Павлова",
+      "position": "Бортпроводник"
+    }
+  ],
+  "flights": [
+    {
+      "flight_id": "FL001-20260601",
+      "aircraft": {
+        "type": "Airbus A320",
+        "number": "AB-542125"
+      },
+      "departure": {
+        "airport": "Курумоч",
+        "time": "2026-06-01T08:00:00"
+      },
+      "arrival": {
+        "airport": "Шереметьево",
+        "time": "2026-06-01T18:00:00"
+      },
+      "crew": [
+        {"specialist_id": 1, "role": "Первый пилот"},
+        {"specialist_id": 2, "role": "Второй пилот"},
+        {"specialist_id": 3, "role": "Второй пилот"},
+        {"specialist_id": 4, "role": "Бортпроводник"},
+        {"specialist_id": 6, "role": "Бортпроводник"}
+      ]
+    },
+    {
+      "flight_id": "FL002-20260602",
+      "aircraft": {
+        "type": "Boeing 737",
+        "number": "BO-789123"
+      },
+      "departure": {
+        "airport": "Шереметьево",
+        "time": "2026-06-02T09:00:00"
+      },
+      "arrival": {
+        "airport": "Пулково",
+        "time": "2026-06-02T17:00:00"
+      },
+      "crew": [
+        {"specialist_id": 1, "role": "Первый пилот"},
+        {"specialist_id": 2, "role": "Второй пилот"},
+        {"specialist_id": 5, "role": "Бортпроводник"},
+        {"specialist_id": 7, "role": "Бортпроводник"}
+      ]
+    },
+    {
+      "flight_id": "FL003-20260603",
+      "aircraft": {
+        "type": "Airbus A321",
+        "number": "AB-345678"
+      },
+      "departure": {
+        "airport": "Пулково",
+        "time": "2026-06-03T08:00:00"
+      },
+      "arrival": {
+        "airport": "Курумоч",
+        "time": "2026-06-03T16:00:00"
+      },
+      "crew": [
+        {"specialist_id": 3, "role": "Первый пилот"},
+        {"specialist_id": 1, "role": "Второй пилот"},
+        {"specialist_id": 4, "role": "Бортпроводник"},
+        {"specialist_id": 8, "role": "Бортпроводник"}
+      ]
+    },
+    {
+      "flight_id": "FL004-20260604",
+      "aircraft": {
+        "type": "Airbus A330",
+        "number": "AB-987654"
+      },
+      "departure": {
+        "airport": "Курумоч",
+        "time": "2026-06-04T07:00:00"
+      },
+      "arrival": {
+        "airport": "Шереметьево",
+        "time": "2026-06-04T17:00:00"
+      },
+      "crew": [
+        {"specialist_id": 6, "role": "Первый пилот"},
+        {"specialist_id": 9, "role": "Второй пилот"},
+        {"specialist_id": 4, "role": "Бортпроводник"},
+        {"specialist_id": 10, "role": "Бортпроводник"}
+      ]
+    },
+    {
+      "flight_id": "FL005-20260605",
+      "aircraft": {
+        "type": "Boeing 777",
+        "number": "BO-456789"
+      },
+      "departure": {
+        "airport": "Шереметьево",
+        "time": "2026-06-05T10:00:00"
+      },
+      "arrival": {
+        "airport": "Пулково",
+        "time": "2026-06-05T18:00:00"
+      },
+      "crew": [
+        {"specialist_id": 2, "role": "Первый пилот"},
+        {"specialist_id": 3, "role": "Второй пилот"},
+        {"specialist_id": 5, "role": "Бортпроводник"},
+        {"specialist_id": 7, "role": "Бортпроводник"}
+      ]
+    },
+    {
+      "flight_id": "FL006-20260606",
+      "aircraft": {
+        "type": "Airbus A320",
+        "number": "AB-111222"
+      },
+      "departure": {
+        "airport": "Пулково",
+        "time": "2026-06-06T08:00:00"
+      },
+      "arrival": {
+        "airport": "Курумоч",
+        "time": "2026-06-06T18:00:00"
+      },
+      "crew": [
+        {"specialist_id": 1, "role": "Первый пилот"},
+        {"specialist_id": 6, "role": "Второй пилот"},
+        {"specialist_id": 8, "role": "Бортпроводник"},
+        {"specialist_id": 10, "role": "Бортпроводник"}
+      ]
+    },
+    {
+      "flight_id": "FL007-20260607",
+      "aircraft": {
+        "type": "Boeing 737",
+        "number": "BO-333444"
+      },
+      "departure": {
+        "airport": "Курумоч",
+        "time": "2026-06-07T09:00:00"
+      },
+      "arrival": {
+        "airport": "Шереметьево",
+        "time": "2026-06-07T19:00:00"
+      },
+      "crew": [
+        {"specialist_id": 2, "role": "Первый пилот"},
+        {"specialist_id": 9, "role": "Второй пилот"},
+        {"specialist_id": 4, "role": "Бортпроводник"},
+        {"specialist_id": 5, "role": "Бортпроводник"}
+      ]
+    },
+    {
+      "flight_id": "FL008-20260608",
+      "aircraft": {
+        "type": "Airbus A321",
+        "number": "AB-555666"
+      },
+      "departure": {
+        "airport": "Шереметьево",
+        "time": "2026-06-08T08:00:00"
+      },
+      "arrival": {
+        "airport": "Пулково",
+        "time": "2026-06-08T18:00:00"
+      },
+      "crew": [
+        {"specialist_id": 3, "role": "Первый пилот"},
+        {"specialist_id": 6, "role": "Второй пилот"},
+        {"specialist_id": 7, "role": "Бортпроводник"},
+        {"specialist_id": 10, "role": "Бортпроводник"}
+      ]
+    },
+    {
+      "flight_id": "FL009-20260609",
+      "aircraft": {
+        "type": "Airbus A330",
+        "number": "AB-777888"
+      },
+      "departure": {
+        "airport": "Пулково",
+        "time": "2026-06-09T06:00:00"
+      },
+      "arrival": {
+        "airport": "Курумоч",
+        "time": "2026-06-09T16:00:00"
+      },
+      "crew": [
+        {"specialist_id": 1, "role": "Первый пилот"},
+        {"specialist_id": 2, "role": "Второй пилот"},
+        {"specialist_id": 8, "role": "Бортпроводник"},
+        {"specialist_id": 9, "role": "Бортпроводник"}
+      ]
+    },
+    {
+      "flight_id": "FL010-20260610",
+      "aircraft": {
+        "type": "Boeing 777",
+        "number": "BO-999000"
+      },
+      "departure": {
+        "airport": "Курумоч",
+        "time": "2026-06-10T10:00:00"
+      },
+      "arrival": {
+        "airport": "Шереметьево",
+        "time": "2026-06-10T20:00:00"
+      },
+      "crew": [
+        {"specialist_id": 6, "role": "Первый пилот"},
+        {"specialist_id": 3, "role": "Второй пилот"},
+        {"specialist_id": 4, "role": "Бортпроводник"},
+        {"specialist_id": 5, "role": "Бортпроводник"}
+      ]
+    },
+    {
+      "flight_id": "FL011-20260611",
+      "aircraft": {
+        "type": "Airbus A320",
+        "number": "AB-123456"
+      },
+      "departure": {
+        "airport": "Шереметьево",
+        "time": "2026-06-11T08:00:00"
+      },
+      "arrival": {
+        "airport": "Пулково",
+        "time": "2026-06-11T16:00:00"
+      },
+      "crew": [
+        {"specialist_id": 2, "role": "Первый пилот"},
+        {"specialist_id": 1, "role": "Второй пилот"},
+        {"specialist_id": 7, "role": "Бортпроводник"},
+        {"specialist_id": 10, "role": "Бортпроводник"}
+      ]
+    },
+    {
+      "flight_id": "FL012-20260612",
+      "aircraft": {
+        "type": "Boeing 737",
+        "number": "BO-654321"
+      },
+      "departure": {
+        "airport": "Пулково",
+        "time": "2026-06-12T09:00:00"
+      },
+      "arrival": {
+        "airport": "Курумоч",
+        "time": "2026-06-12T19:00:00"
+      },
+      "crew": [
+        {"specialist_id": 3, "role": "Первый пилот"},
+        {"specialist_id": 9, "role": "Второй пилот"},
+        {"specialist_id": 4, "role": "Бортпроводник"},
+        {"specialist_id": 8, "role": "Бортпроводник"}
+      ]
+    },
+    {
+      "flight_id": "FL013-20260613",
+      "aircraft": {
+        "type": "Airbus A321",
+        "number": "AB-789012"
+      },
+      "departure": {
+        "airport": "Курумоч",
+        "time": "2026-06-13T08:00:00"
+      },
+      "arrival": {
+        "airport": "Шереметьево",
+        "time": "2026-06-13T18:00:00"
+      },
+      "crew": [
+        {"specialist_id": 6, "role": "Первый пилот"},
+        {"specialist_id": 2, "role": "Второй пилот"},
+        {"specialist_id": 5, "role": "Бортпроводник"},
+        {"specialist_id": 7, "role": "Бортпроводник"}
+      ]
+    },
+    {
+      "flight_id": "FL014-20260614",
+      "aircraft": {
+        "type": "Airbus A330",
+        "number": "AB-234567"
+      },
+      "departure": {
+        "airport": "Шереметьево",
+        "time": "2026-06-14T06:00:00"
+      },
+      "arrival": {
+        "airport": "Пулково",
+        "time": "2026-06-14T16:00:00"
+      },
+      "crew": [
+        {"specialist_id": 1, "role": "Первый пилот"},
+        {"specialist_id": 3, "role": "Второй пилот"},
+        {"specialist_id": 8, "role": "Бортпроводник"},
+        {"specialist_id": 10, "role": "Бортпроводник"}
+      ]
+    },
+    {
+      "flight_id": "FL015-20260615",
+      "aircraft": {
+        "type": "Boeing 777",
+        "number": "BO-345678"
+      },
+      "departure": {
+        "airport": "Пулково",
+        "time": "2026-06-15T10:00:00"
+      },
+      "arrival": {
+        "airport": "Курумоч",
+        "time": "2026-06-15T20:00:00"
+      },
+      "crew": [
+        {"specialist_id": 2, "role": "Первый пилот"},
+        {"specialist_id": 6, "role": "Второй пилот"},
+        {"specialist_id": 4, "role": "Бортпроводник"},
+        {"specialist_id": 9, "role": "Бортпроводник"}
+      ]
+    },
+    {
+      "flight_id": "FL016-20260616",
+      "aircraft": {
+        "type": "Airbus A320",
+        "number": "AB-456789"
+      },
+      "departure": {
+        "airport": "Курумоч",
+        "time": "2026-06-16T08:00:00"
+      },
+      "arrival": {
+        "airport": "Шереметьево",
+        "time": "2026-06-16T18:00:00"
+      },
+      "crew": [
+        {"specialist_id": 1, "role": "Первый пилот"},
+        {"specialist_id": 9, "role": "Второй пилот"},
+        {"specialist_id": 5, "role": "Бортпроводник"},
+        {"specialist_id": 7, "role": "Бортпроводник"}
+      ]
+    },
+    {
+      "flight_id": "FL017-20260617",
+      "aircraft": {
+        "type": "Boeing 737",
+        "number": "BO-567890"
+      },
+      "departure": {
+        "airport": "Шереметьево",
+        "time": "2026-06-17T09:00:00"
+      },
+      "arrival": {
+        "airport": "Пулково",
+        "time": "2026-06-17T17:00:00"
+      },
+      "crew": [
+        {"specialist_id": 3, "role": "Первый пилот"},
+        {"specialist_id": 6, "role": "Второй пилот"},
+        {"specialist_id": 4, "role": "Бортпроводник"},
+        {"specialist_id": 8, "role": "Бортпроводник"}
+      ]
+    },
+    {
+      "flight_id": "FL018-20260618",
+      "aircraft": {
+        "type": "Airbus A321",
+        "number": "AB-678901"
+      },
+      "departure": {
+        "airport": "Пулково",
+        "time": "2026-06-18T08:00:00"
+      },
+      "arrival": {
+        "airport": "Курумоч",
+        "time": "2026-06-18T16:00:00"
+      },
+      "crew": [
+        {"specialist_id": 2, "role": "Первый пилот"},
+        {"specialist_id": 1, "role": "Второй пилот"},
+        {"specialist_id": 7, "role": "Бортпроводник"},
+        {"specialist_id": 10, "role": "Бортпроводник"}
+      ]
+    },
+    {
+      "flight_id": "FL019-20260619",
+      "aircraft": {
+        "type": "Airbus A330",
+        "number": "AB-789012"
+      },
+      "departure": {
+        "airport": "Курумоч",
+        "time": "2026-06-19T07:00:00"
+      },
+      "arrival": {
+        "airport": "Шереметьево",
+        "time": "2026-06-19T17:00:00"
+      },
+      "crew": [
+        {"specialist_id": 6, "role": "Первый пилот"},
+        {"specialist_id": 9, "role": "Второй пилот"},
+        {"specialist_id": 4, "role": "Бортпроводник"},
+        {"specialist_id": 5, "role": "Бортпроводник"}
+      ]
+    },
+    {
+      "flight_id": "FL020-20260620",
+      "aircraft": {
+        "type": "Boeing 777",
+        "number": "BO-890123"
+      },
+      "departure": {
+        "airport": "Шереметьево",
+        "time": "2026-06-20T10:00:00"
+      },
+      "arrival": {
+        "airport": "Пулково",
+        "time": "2026-06-20T20:00:00"
+      },
+      "crew": [
+        {"specialist_id": 1, "role": "Первый пилот"},
+        {"specialist_id": 2, "role": "Второй пилот"},
+        {"specialist_id": 3, "role": "Второй пилот"},
+        {"specialist_id": 8, "role": "Бортпроводник"},
+        {"specialist_id": 10, "role": "Бортпроводник"}
+      ]
+    }
+  ]
+}
